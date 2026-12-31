@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "package": "com.iamkaf.bonded.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "client": [
+    "CrossbowItemMixin",
+    "ItemMixin",
+    "ShieldItemMixin"
+  ],
+  "mixins": [
+    "SmithingMenuMixin",
+    "ShearsItemMixin",
+    "SheepMixin",
+    "MushroomCowMixin",
+    "SnowGolemMixin",
+    "BeehiveBlockMixin",
+    "PumpkinBlockMixin",
+    "FishingHookMixin",
+    "BrushableBlockEntityMixin",
+    "FlintAndSteelItemMixin",
+    "CreeperMixin",
+    "TntBlockMixin",
+    "StackBonusMixin",
+    "ShieldBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
